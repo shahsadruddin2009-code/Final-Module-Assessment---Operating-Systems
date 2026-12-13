@@ -1,0 +1,84 @@
+==============================================================================
+ DISCRETIONARY ACCESS CONTROL (DAC) PERMISSION AUDIT REPORT
+==============================================================================
+ Run Date & Time   : 2026-12-06 00:42:51
+ Target Directory  : /home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/test_environment
+ Executing User    : shahsadruddin007 (UID=1000)
+ Auto-Remediation  : DISABLED (Audit-Only)
+ Total Nodes Found : 19
+==============================================================================
+
+[1] WORLD-WRITABLE FILES (DAC Violation: Unauthorised Modification Risk)
+------------------------------------------------------------------------------
+  [HIGH] /home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/test_environment/HR_Department/contractor_roster.csv
+         Current Permissions : 647 (-rw-r--rwx) shahsadruddin007:shahsadruddin007
+         DAC Assessment      : Any local account ('other') can overwrite or tamper with file contents.
+         Recommended Fix     : chmod o-w "/home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/test_environment/HR_Department/contractor_roster.csv"
+  [HIGH] /home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/test_environment/HR_Department/onboarding_notes.txt
+         Current Permissions : 666 (-rw-rw-rw-) shahsadruddin007:shahsadruddin007
+         DAC Assessment      : Any local account ('other') can overwrite or tamper with file contents.
+         Recommended Fix     : chmod o-w "/home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/test_environment/HR_Department/onboarding_notes.txt"
+  [HIGH] /home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/test_environment/Finance_Department/petty_cash_log.txt
+         Current Permissions : 666 (-rw-rw-rw-) shahsadruddin007:shahsadruddin007
+         DAC Assessment      : Any local account ('other') can overwrite or tamper with file contents.
+         Recommended Fix     : chmod o-w "/home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/test_environment/Finance_Department/petty_cash_log.txt"
+
+[2] WORLD-WRITABLE DIRECTORIES WITHOUT STICKY BIT (Deletion/Rename Risk)
+------------------------------------------------------------------------------
+  [HIGH] /home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/test_environment/Finance_Department/shared_invoices
+         Current Permissions : 777 (drwxrwxrwx) shahsadruddin007:shahsadruddin007
+         DAC Assessment      : Any user can delete or replace files owned by other users in this folder.
+         Recommended Fix     : chmod 0750 "/home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/test_environment/Finance_Department/shared_invoices"  (or 'chmod +t' if shared dropbox intended)
+
+[3] SUID / SGID PRIVILEGED EXECUTABLES (Privilege Escalation Risk)
+------------------------------------------------------------------------------
+  [CRITICAL] /home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/test_environment/IT_Operations/net_diag_helper.sh
+         Current Permissions : 4755 (-rwsr-xr-x) shahsadruddin007:shahsadruddin007
+         DAC Assessment      : Executes with elevated owner/group EUID/EGID instead of caller privileges.
+         Recommended Fix     : chmod u-s,g-s "/home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/test_environment/IT_Operations/net_diag_helper.sh"
+  [CRITICAL] /home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/test_environment/Finance_Department/expense_calc.sh
+         Current Permissions : 2755 (-rwxr-sr-x) shahsadruddin007:shahsadruddin007
+         DAC Assessment      : Executes with elevated owner/group EUID/EGID instead of caller privileges.
+         Recommended Fix     : chmod u-s,g-s "/home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/test_environment/Finance_Department/expense_calc.sh"
+
+[4] SENSITIVE / KEY FILES WITH EXCESSIVE PERMISSIONS (Confidentiality Risk)
+------------------------------------------------------------------------------
+  [HIGH] /home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/test_environment/IT_Operations/deploy_key_secret.pem
+         Current Permissions : 644 (-rw-r--r--) shahsadruddin007:shahsadruddin007
+         DAC Assessment      : Secret/key material must be strictly owner-only (0600).
+         Recommended Fix     : chmod 0600 "/home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/test_environment/IT_Operations/deploy_key_secret.pem"
+  [MEDIUM] /home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/test_environment/HR_Department/salary_bands_confidential.csv
+         Current Permissions : 664 (-rw-rw-r--) shahsadruddin007:shahsadruddin007
+         DAC Assessment      : Departmental confidential data exposed to 'other' users.
+         Recommended Fix     : chmod 0640 "/home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/test_environment/HR_Department/salary_bands_confidential.csv"
+
+[5] EXTENDED POSIX ACL ENTRIES (getfacl Inspection)
+------------------------------------------------------------------------------
+  [PASS] No overly permissive extended POSIX ACLs found.
+
+[6] ORPHANED / UNOWNED FILES (Accountability Check)
+------------------------------------------------------------------------------
+  [PASS] All audited files map to valid user and group owners.
+
+[7] MANDATORY ACCESS CONTROL (MAC) & KERNEL SYSCTL POSTURE (Read-Only)
+------------------------------------------------------------------------------
+  MAC Framework       : Not Detected (Standard DAC-Only Kernel / Container)
+  [PASS] fs.protected_symlinks          = 1    (Mitigates /tmp symlink TOCTOU races)
+  [PASS] fs.protected_hardlinks         = 1    (Blocks hardlinking to SUID/unowned files)
+  [PASS] kernel.randomize_va_space      = 2    (Full ASLR memory layout randomisation)
+  [WARN] kernel.kptr_restrict           = 0    (Recommended >= 1: Masks kernel pointer addresses in /proc)
+  [WARN] kernel.dmesg_restrict          = 0    (Recommended >= 1: Restricts unprivileged kernel ring buffer reads)
+
+==============================================================================
+ AUDIT SUMMARY (2026-12-06 00:42:51)
+==============================================================================
+  World-Writable Files                       : 3
+  World-Writable Directories (No Sticky Bit) : 1
+  SUID / SGID Privileged Files               : 2
+  Exposed Confidential / Key Files           : 2
+  Overly Permissive POSIX ACLs               : 0
+  Orphaned / Unowned Nodes                   : 0
+------------------------------------------------------------------------------
+  TOTAL DAC WEAKNESSES DETECTED              : 8
+  Saved Report Path                          : /home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/reports/permission_audit_20261206_004251.txt
+==============================================================================

@@ -1,0 +1,9 @@
+{
+  "incident_id": "incident_20261206_000757",
+  "timestamp": "2026-12-06 00:07:57",
+  "host_summary": "Linux 6.18.50+rpt-rpi-v8 (aarch64) [Raspberry Pi Detected]",
+  "quarantine_dir": null,
+  "file_threats": [],
+  "vulnerable_ports": [],
+  "actions": []
+}

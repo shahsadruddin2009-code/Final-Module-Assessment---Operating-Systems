@@ -1,0 +1,18 @@
+{
+  "incident_id": "incident_20261206_194446",
+  "created_at": "2026-12-06 19:44:46",
+  "actor": "admin",
+  "items": [
+    {
+      "original_path": "/home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/test_environment/R_and_D_Lab/.hidden_telemetry_probe.sh",
+      "relative_path": "R_and_D_Lab/.hidden_telemetry_probe.sh",
+      "category": "SPYWARE",
+      "severity": "HIGH",
+      "reason": "Hidden executable file ('.hidden_telemetry_probe.sh') in workspace",
+      "infected_sha256": "7b206d6b94b6f49ab5533a7d832cd73a5fc0f7c2138b9474522d03f3c92b9995",
+      "quarantine_file": "/home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/quarantine/incident_20261206_194446/01_R_and_D_Lab__.hidden_telemetry_probe.sh.quarantined",
+      "repair_status": "QUARANTINED_MALICIOUS_DROPPER",
+      "timestamp": "2026-12-06 19:44:46"
+    }
+  ]
+}

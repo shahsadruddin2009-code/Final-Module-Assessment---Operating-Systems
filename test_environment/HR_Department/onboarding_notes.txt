@@ -1,0 +1,2 @@
+New starter induction checklist and desk allocation notes.
+WARNING: Deliberately configured as world-writable (0666) for DAC audit testing.

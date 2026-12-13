@@ -1,0 +1,13 @@
+{
+  "Engineering": {
+    "created_at": "2026-12-06 19:50:36",
+    "default_access": "none",
+    "directory": "Engineering",
+    "iterations": 600000,
+    "owner": "admin",
+    "password_hash": "bb22672da437ac480977726cc0acab669d0ed0b322338888dcf6269e55a86a6d",
+    "password_protected": true,
+    "permissions": {},
+    "salt": "c9add495d6af291516a93c33e78d3009"
+  }
+}

@@ -1,0 +1,6 @@
+# Enforce Unix LF line endings on all Bash and Python files so scripts run
+# directly on Ubuntu Linux and Raspberry Pi OS without '\r' interpreter errors.
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf

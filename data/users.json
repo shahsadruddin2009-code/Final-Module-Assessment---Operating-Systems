@@ -1,0 +1,39 @@
+{
+  "admin": {
+    "allow_custom_bash": true,
+    "created_at": "2026-12-05 23:12:44",
+    "created_by": "bootstrap",
+    "failed_attempts": 0,
+    "failures_since_login": 0,
+    "iterations": 600000,
+    "last_login_at": "2026-12-09 23:25:34",
+    "locked_until": 0.0,
+    "must_change_password": false,
+    "password_changed_at": 1796604247.95,
+    "password_hash": "38018fda05b415edf4db7b7fa3e143f2289c0d0afd7bfd110c9039d2f6b2e17d",
+    "password_history": [
+      {
+        "iterations": 600000,
+        "password_hash": "5c69970459081dc755a0cde817379c55bed32ec65f1d6c8c19221d3f2efbc049",
+        "salt": "0ab895412ebcc1a36aff21381ab48df0"
+      }
+    ],
+    "role": "admin",
+    "salt": "570fc298f9792076a052a66edcb85aa4",
+    "username": "admin"
+  },
+  "shahsadruddin007": {
+    "allow_custom_bash": true,
+    "created_at": "2026-12-05 23:44:37",
+    "created_by": "admin",
+    "failed_attempts": 0,
+    "failures_since_login": 0,
+    "iterations": 600000,
+    "last_login_at": "2026-12-09 13:33:43",
+    "locked_until": 0.0,
+    "password_hash": "26897fcf998a3543e5e1a3258abef5d07bb42131a2725674db9c7e6940f42e4f",
+    "role": "admin",
+    "salt": "8e53eaa8ea62b435162cc1232d3d124e",
+    "username": "shahsadruddin007"
+  }
+}

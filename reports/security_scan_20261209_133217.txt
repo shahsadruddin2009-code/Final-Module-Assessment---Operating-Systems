@@ -1,0 +1,83 @@
+==============================================================================
+ SPYWARE, MALWARE & SYSTEM HEALTH DIAGNOSTIC REPORT
+==============================================================================
+ Run Date & Time   : 2026-12-09 13:32:17
+ Target Workspace  : /home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/test_environment
+ Host Platform     : Linux 6.18.50+rpt-rpi-v8 aarch64
+==============================================================================
+
+[1] SYSTEM HEALTH & LIVE 'top' USAGE OVERVIEW
+------------------------------------------------------------------------------
+  Uptime & Load     :  13:32:17 up  7:30,  2 users,  load average: 0.54, 0.48, 0.25
+  Pi/SoC Temp       : 49.7 C
+  Zombie Processes  : 0
+
+  --- top -b -n 1 (Header & Top Tasks) ---
+  top - 13:32:18 up  7:30,  2 users,  load average: 0.54, 0.48, 0.25
+  Tasks: 201 total,   1 running, 200 sleeping,   0 stopped,   0 zombie
+  %Cpu(s):  2.3 us,  2.3 sy,  0.0 ni, 95.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+  MiB Mem :   1846.6 total,    147.6 free,   1065.1 used,    743.1 buff/cache     
+  MiB Swap:   1846.0 total,   1846.0 free,      0.0 used.    781.5 avail Mem 
+  
+      PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    22703 shahsad+  20   0   27980  12556   8660 S   9.1   0.7   0:01.62 code-fd90a6deb0
+        1 root      20   0   25472  14896  10604 S   0.0   0.8   0:27.51 systemd
+        2 root      20   0       0      0      0 S   0.0   0.0   0:00.05 kthreadd
+        3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+        4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_gp
+        5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-sync_wq
+        6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-kvfree_rcu_reclaim
+        7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_flushwq
+
+[2] ACTIVE PROCESS SCAN (Spyware / Keyloggers / Miners / Temp Execution)
+------------------------------------------------------------------------------
+  [CLEAN] No known spyware, keylogger, or RAM-disk rogue processes running.
+
+[3] WORKSPACE FILE & HEURISTIC MALWARE / SPYWARE SCAN
+------------------------------------------------------------------------------
+  [CLEAN] No virus signatures, hidden executables, masqueraded files, or spyware hooks found.
+
+[4] PERSISTENCE, LISTENING SOCKETS & VULNERABLE PORT RISK AUDIT
+------------------------------------------------------------------------------
+  User Crontab      : No active scheduled user cron jobs.
+
+  Active Listening Sockets (ss -tulnp):
+    Netid State  Recv-Q Send-Q               Local Address:Port  Peer Address:PortProcess                                    
+    udp   UNCONN 0      0                          0.0.0.0:59050      0.0.0.0:*                                              
+    udp   UNCONN 0      0                          0.0.0.0:111        0.0.0.0:*                                              
+    udp   UNCONN 0      0                          0.0.0.0:5353       0.0.0.0:*                                              
+    udp   UNCONN 0      0                                *:33695            *:*                                              
+    udp   UNCONN 0      0                                *:111              *:*                                              
+    udp   UNCONN 0      0                                *:5353             *:*                                              
+    udp   UNCONN 0      0      [fe80::c531:e3b8:9a97:14a8]:546              *:*                                              
+    tcp   LISTEN 0      4096                       0.0.0.0:111        0.0.0.0:*                                              
+    tcp   LISTEN 0      128                        0.0.0.0:22         0.0.0.0:*                                              
+    tcp   LISTEN 0      511                      127.0.0.1:27530      0.0.0.0:*    users:(("MainThread",pid=22541,fd=31))    
+    tcp   LISTEN 0      128                      127.0.0.1:37377      0.0.0.0:*    users:(("code-fd90a6deb0",pid=22416,fd=9))
+    tcp   LISTEN 0      128                      127.0.0.1:45619      0.0.0.0:*    users:(("code-fd90a6deb0",pid=22703,fd=9))
+    tcp   LISTEN 0      511                      127.0.0.1:45525      0.0.0.0:*    users:(("MainThread",pid=22541,fd=33))    
+    tcp   LISTEN 0      4096                          [::]:111           [::]:*                                              
+
+  --- Vulnerable & Backdoor Port Risk Evaluation ---
+  [CLEAN] No known vulnerable, unencrypted, or backdoor C2 ports listening.
+
+[5] NATIVE LINUX ANTIVIRUS / ROOTKIT ENGINE STATUS
+------------------------------------------------------------------------------
+  [OPTIONAL]  clamscan not installed (Ubuntu/Pi: sudo apt install clamscan)
+  [OPTIONAL]  rkhunter not installed (Ubuntu/Pi: sudo apt install rkhunter)
+  [OPTIONAL]  chkrootkit not installed (Ubuntu/Pi: sudo apt install chkrootkit)
+
+==============================================================================
+ SECURITY, VIRUS/MALWARE/SPYWARE & PORT SCAN SUMMARY (2026-12-09 13:32:17)
+==============================================================================
+  Virus / Dropper Signature Matches          : 0
+  Suspicious Spyware/Miner Processes         : 0
+  Hidden Executable Files                    : 0
+  Masqueraded Double-Extension Files         : 0
+  Malware / Spyware Heuristic Matches        : 0
+  Vulnerable / Backdoor Open Ports           : 0
+  Zombie Processes                           : 0
+------------------------------------------------------------------------------
+  TOTAL SECURITY INDICATORS FLAGGED          : 0
+  Saved Report Path                          : /home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/reports/security_scan_20261209_133217.txt
+==============================================================================

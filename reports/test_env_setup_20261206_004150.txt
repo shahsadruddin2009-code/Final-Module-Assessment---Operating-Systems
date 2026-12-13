@@ -1,0 +1,30 @@
+==============================================================================
+ TEST ENVIRONMENT INITIALISATION REPORT
+==============================================================================
+ Run Date & Time : 2026-12-06 00:41:50
+ Target Root     : /home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/test_environment
+ Host Platform   : Linux 6.18.50+rpt-rpi-v8 aarch64
+------------------------------------------------------------------------------
+ Created Organisational Folders & Seeded Artefacts:
+------------------------------------------------------------------------------
+  Finance_Department                               | 750 (drwxr-x---) owner=shahsadruddin007:shahsadruddin007
+  Finance_Department/expense_calc.sh               | 2755 (-rwxr-sr-x) owner=shahsadruddin007:shahsadruddin007
+  Finance_Department/petty_cash_log.txt            | 666 (-rw-rw-rw-) owner=shahsadruddin007:shahsadruddin007
+  Finance_Department/q4_budget_forecast.csv        | 600 (-rw-------) owner=shahsadruddin007:shahsadruddin007
+  Finance_Department/shared_invoices               | 777 (drwxrwxrwx) owner=shahsadruddin007:shahsadruddin007
+  Finance_Department/shared_invoices/inv_2026_0091.txt | 644 (-rw-r--r--) owner=shahsadruddin007:shahsadruddin007
+  HR_Department                                    | 750 (drwxr-x---) owner=shahsadruddin007:shahsadruddin007
+  HR_Department/contractor_roster.csv              | 647 (-rw-r--rwx) owner=shahsadruddin007:shahsadruddin007
+  HR_Department/leave_policy_2026.txt              | 640 (-rw-r-----) owner=shahsadruddin007:shahsadruddin007
+  HR_Department/onboarding_notes.txt               | 666 (-rw-rw-rw-) owner=shahsadruddin007:shahsadruddin007
+  HR_Department/salary_bands_confidential.csv      | 664 (-rw-rw-r--) owner=shahsadruddin007:shahsadruddin007
+  IT_Operations                                    | 750 (drwxr-x---) owner=shahsadruddin007:shahsadruddin007
+  IT_Operations/deploy_key_secret.pem              | 644 (-rw-r--r--) owner=shahsadruddin007:shahsadruddin007
+  IT_Operations/net_diag_helper.sh                 | 4755 (-rwsr-xr-x) owner=shahsadruddin007:shahsadruddin007
+  IT_Operations/server_inventory.txt               | 640 (-rw-r-----) owner=shahsadruddin007:shahsadruddin007
+  R_and_D_Lab                                      | 750 (drwxr-x---) owner=shahsadruddin007:shahsadruddin007
+  R_and_D_Lab/.hidden_telemetry_probe.sh           | 755 (-rwxr-xr-x) owner=shahsadruddin007:shahsadruddin007
+  R_and_D_Lab/iot_architecture_spec.md             | 640 (-rw-r-----) owner=shahsadruddin007:shahsadruddin007
+==============================================================================
+ Status: Test environment successfully provisioned with deliberate DAC findings.
+==============================================================================

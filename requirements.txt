@@ -1,0 +1,9 @@
+# =============================================================================
+# Linux & Raspberry Pi OS Administration Suite - Python Dependencies
+# =============================================================================
+# Core functionality uses ONLY the Python 3.8+ Standard Library (subprocess,
+# hashlib, hmac, secrets, json, pathlib, shutil, tarfile, urllib, getpass) so
+# the suite runs out-of-the-box on fresh Ubuntu and Raspberry Pi OS installs.
+#
+# Optional enhancement (supported automatically if installed):
+# psutil>=5.9.0

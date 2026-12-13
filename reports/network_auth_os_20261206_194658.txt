@@ -1,0 +1,49 @@
+==============================================================================
+ OS NETWORK AUTHENTICATION, SSH HARDENING & INTRUSION AUDIT REPORT
+==============================================================================
+ Run Date & Time   : 2026-12-06 19:46:58
+ Hostname / Kernel : shahzad-sadruddin | Linux 6.18.50+rpt-rpi-v8 aarch64
+ SSH Config Path   : /etc/ssh/sshd_config
+==============================================================================
+
+[1] SSH DAEMON (sshd_config) NETWORK AUTHENTICATION POSTURE
+------------------------------------------------------------------------------
+  [PASS]     PermitEmptyPasswords = no
+  [PASS]     PermitRootLogin = prohibit-password
+  [PASS]     PubkeyAuthentication = yes
+  [MEDIUM]   PasswordAuthentication = yes -> Exposed to SSH credential stuffing on Raspberry Pi/Ubuntu.
+             Remediation: Provision SSH keys and set 'PasswordAuthentication no'
+  [LOW]      MaxAuthTries = 6 -> Recommend setting 'MaxAuthTries 3' or '4'
+
+[2] PAM LOCKOUT, HOST FIREWALL & INTRUSION PREVENTION STATUS
+------------------------------------------------------------------------------
+  [INFO]     PAM SSH Brute-Force Module : Standard PAM stack (no explicit pam_faillock rule in sshd)
+  [OPTIONAL]  Network Defense Tool      : ufw not installed (sudo apt install ufw)
+  [OPTIONAL]  Network Defense Tool      : fail2ban-client not installed (sudo apt install fail2ban)
+
+[3] ACTIVE AUTHENTICATED SESSIONS & ESTABLISHED NETWORK CONNECTIONS
+------------------------------------------------------------------------------
+  Logged-In OS Sessions (who):
+    shahsadruddin007 sshd pts/3   2026-12-06 18:47 (192.168.2.11)
+    lightdm  seat0        2026-12-06 00:49
+
+  Established TCP Sessions (ss -tn state established):
+    Recv-Q Send-Q Local Address:Port     Peer Address:Port 
+    0      0          127.0.0.1:25911       127.0.0.1:40124
+    0      0          127.0.0.1:40124       127.0.0.1:25911
+    0      100     192.168.2.20:22       192.168.2.11:53111
+    0      63         127.0.0.1:42545       127.0.0.1:36110
+    0      0          127.0.0.1:36110       127.0.0.1:42545
+    0      0       192.168.2.20:49904 176.126.241.226:443  
+
+[4] FAILED NETWORK AUTHENTICATION & BRUTE-FORCE TELEMETRY
+------------------------------------------------------------------------------
+  Auth Log Source               : /var/log/auth.log
+  Failed Network Auth Events    : 0
+0
+
+==============================================================================
+ NETWORK AUTHENTICATION AUDIT SUMMARY (2026-12-06 19:46:58)
+==============================================================================
+  SSH / Network Config Weaknesses            : 2
+  Failed OS Network Login Attempts           : 0

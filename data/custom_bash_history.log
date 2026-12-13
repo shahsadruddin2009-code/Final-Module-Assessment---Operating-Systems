@@ -1,0 +1,41 @@
+[2026-12-05 23:33:26] user=admin role=admin rc=100 duration=0.366s status=NONZERO_EXIT(100) | cmd=sudo apt udpate
+[2026-12-05 23:33:47] user=admin role=admin rc=1 duration=0.022s status=NONZERO_EXIT(1) | cmd=sudo update
+[2026-12-05 23:34:07] user=admin role=admin rc=0 duration=0.012s status=OK | cmd=uname -a
+[2026-12-05 23:34:54] user=admin role=admin rc=0 duration=0.025s status=OK | cmd=dir
+[2026-12-05 23:35:53] user=admin role=admin rc=0 duration=0.014s status=OK | cmd=clear
+[2026-12-06 00:10:53] user=shahsadruddin007 role=admin rc=0 duration=0.01s status=OK | cmd=date
+[2026-12-06 00:11:01] user=shahsadruddin007 role=admin rc=0 duration=0.008s status=OK | cmd=time
+[2026-12-06 00:11:28] user=shahsadruddin007 role=admin rc=127 duration=0.005s status=NONZERO_EXIT(127) | cmd=time change
+[2026-12-06 00:11:55] user=shahsadruddin007 role=admin rc=0 duration=0.041s status=OK | cmd=lsblk
+[2026-12-06 00:12:34] user=shahsadruddin007 role=admin rc=130 duration=6.182s status=INTERRUPTED | cmd=sudo apt update
+[2026-12-06 00:41:04] user=shahsadruddin007 role=admin rc=0 duration=0.012s status=OK | cmd=date
+[2026-12-06 00:41:08] user=shahsadruddin007 role=admin rc=0 duration=0.007s status=OK | cmd=time
+[2026-12-09 18:37:09] user=shahsadruddin007 role=admin rc=0 duration=0.004s status=OK | cmd=date
+[2026-12-09 18:37:13] user=shahsadruddin007 role=admin rc=0 duration=0.007s status=OK | cmd=time
+[2026-12-09 18:37:51] user=shahsadruddin007 role=admin rc=0 duration=0.011s status=OK | cmd=date
+[2026-12-09 18:38:11] user=shahsadruddin007 role=admin rc=0 duration=0.206s status=OK | cmd=timedatectl
+[2026-12-09 18:38:39] user=shahsadruddin007 role=admin rc=1 duration=0.036s status=NONZERO_EXIT(1) | cmd=watch -n 1date
+[2026-12-09 18:39:10] user=shahsadruddin007 role=admin rc=130 duration=17.456s status=INTERRUPTED | cmd=watch -n 1 date
+[2026-12-09 18:39:39] user=shahsadruddin007 role=admin rc=0 duration=0.007s status=OK | cmd=pwd
+[2026-12-09 18:39:49] user=shahsadruddin007 role=admin rc=0 duration=0.017s status=OK | cmd=ls
+[2026-12-09 18:39:54] user=shahsadruddin007 role=admin rc=0 duration=0.014s status=OK | cmd=ls -la
+[2026-12-09 18:40:02] user=shahsadruddin007 role=admin rc=1 duration=0.008s status=NONZERO_EXIT(1) | cmd=cd documents
+[2026-12-09 18:40:27] user=shahsadruddin007 role=admin rc=0 duration=0.004s status=OK | cmd=hostname
+[2026-12-09 18:40:41] user=shahsadruddin007 role=admin rc=0 duration=0.026s status=OK | cmd=whoami
+[2026-12-09 18:40:46] user=shahsadruddin007 role=admin rc=0 duration=0.011s status=OK | cmd=id
+[2026-12-09 18:40:57] user=shahsadruddin007 role=admin rc=0 duration=0.018s status=OK | cmd=ip addr
+[2026-12-09 18:41:54] user=shahsadruddin007 role=admin rc=1 duration=0.018s status=NONZERO_EXIT(1) | cmd=ps auz
+[2026-12-09 18:41:57] user=shahsadruddin007 role=admin rc=0 duration=0.064s status=OK | cmd=ps aux
+[2026-12-09 18:42:17] user=shahsadruddin007 role=admin rc=0 duration=0.015s status=OK | cmd=uptime
+[2026-12-09 18:42:37] user=shahsadruddin007 role=admin rc=130 duration=14.993s status=INTERRUPTED | cmd=top
+[2026-12-09 18:43:04] user=shahsadruddin007 role=admin rc=130 duration=20.319s status=INTERRUPTED | cmd=htop
+[2026-12-09 18:43:44] user=shahsadruddin007 role=admin rc=130 duration=20.559s status=INTERRUPTED | cmd=ping google.com
+[2026-12-09 23:14:09] user=admin role=admin rc=100 duration=0.438s status=NONZERO_EXIT(100) | cmd=sudo apt udapte
+[2026-12-09 23:14:27] user=admin role=admin rc=0 duration=0.018s status=OK | cmd=whoami
+[2026-12-09 23:14:47] user=admin role=admin rc=0 duration=0.024s status=OK | cmd=ls
+[2026-12-09 23:15:08] user=admin role=admin rc=0 duration=0.019s status=OK | cmd=date
+[2026-12-09 23:15:32] user=admin role=admin rc=0 duration=0.003s status=OK | cmd=time
+[2026-12-09 23:20:53] user=admin role=admin rc=0 duration=5.938s status=OK | cmd=sudo apt update
+[2026-12-09 23:21:13] user=admin role=admin rc=0 duration=0.011s status=OK | cmd=date
+[2026-12-09 23:23:18] user=admin role=admin rc=0 duration=0.008s status=OK | cmd=date
+[2026-12-09 23:25:39] user=admin role=admin rc=0 duration=0.012s status=OK | cmd=date

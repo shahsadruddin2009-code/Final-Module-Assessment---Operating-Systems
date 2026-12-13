@@ -1,0 +1,22 @@
+{
+  "allowed_cidrs": [
+    "127.0.0.0/8",
+    "::1/128",
+    "10.0.0.0/8",
+    "172.16.0.0/12",
+    "192.168.0.0/16"
+  ],
+  "blocked_ips": [],
+  "enforce_cidr_allowlist": true,
+  "hmac_key_hex": "ea5405f1a92dc364928d5c7c08f846ea1e03b513829251aa26133c8c654df56b",
+  "ip_failures": {},
+  "issued_tokens": {
+    "03c943514574cde7": {
+      "client_ip": "127.0.0.1",
+      "expires_at": 1796535566.478,
+      "role": "admin",
+      "username": "shahsadruddin007"
+    }
+  },
+  "revoked_tokens": []
+}

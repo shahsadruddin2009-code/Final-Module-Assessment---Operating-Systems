@@ -1,0 +1,78 @@
+==============================================================================
+ SYSTEM RESOURCE, PROCESS & HEALTH MONITOR REPORT
+==============================================================================
+ Run Date & Time      : 2026-12-05 23:40:32
+ Hostname / Kernel    : shahzad-sadruddin | Linux 6.18.50+rpt-rpi-v8 aarch64
+ Load Average (1/5/15): 0.43, 0.33, 0.30
+ CPU Thermal Sensor   : 48.2 C [OPTIMAL]
+ CPU Scaling Profile  : Governor=ondemand | Clock=1100 MHz
+ Pi Throttle Bitmask  : 0x0 [HEALTHY - Zero power or thermal throttling events]
+ Kernel Task States   : Total=200 | Running(R)=2 | Sleeping(S)=198 | DiskWait(D)=0 | Stopped(T)=0 | Zombie(Z)=0
+ Configured Thresholds: CPU > 80% | Memory > 75% | Disk > 85%
+==============================================================================
+
+[1] THRESHOLD EVALUATION SUMMARY
+------------------------------------------------------------------------------
+  CPU Utilisation        :    9.8%   (Threshold: 80%)  --> [OK]
+  Memory Utilisation     :   53.7%   (Threshold: 75%)  --> [OK]  (991 MB / 1846 MB)
+  Disk Space Usage       :     22%   (Threshold: 85%)  --> [OK]  (Mount: / | 12G / 57G (43G free))
+  Swap Usage             : 93 MB / 1845 MB
+
+[2] ALL MOUNTED LOCAL FILESYSTEMS
+------------------------------------------------------------------------------
+  Filesystem                   Size     Used    Avail   Use%  Mounted
+  /dev/sdb2                     57G      12G      43G    22%  /
+  /dev/sdb1                    505M      88M     417M    18%  /boot/firmware
+
+[3] LIVE 'top' SYSTEM HEALTH SNAPSHOT (2026-12-05 23:40:32)
+------------------------------------------------------------------------------
+  top - 23:40:32 up  2:55,  4 users,  load average: 0.43, 0.33, 0.30
+  Tasks: 203 total,   1 running, 202 sleeping,   0 stopped,   0 zombie
+  %Cpu(s):  0.0 us,  2.0 sy,  0.0 ni, 94.1 id,  3.9 wa,  0.0 hi,  0.0 si,  0.0 st 
+  MiB Mem :   1846.6 total,    447.4 free,    993.3 used,    497.1 buff/cache     
+  MiB Swap:   1846.0 total,   1752.5 free,     93.5 used.    853.3 avail Mem 
+  
+      PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    22953 shahsad+  20   0   10180   4840   2840 R   9.1   0.3   0:00.02 top
+        1 root      20   0   25456  12652  10360 S   0.0   0.7   0:12.22 systemd
+        2 root      20   0       0      0      0 S   0.0   0.0   0:00.02 kthreadd
+        3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+        4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_gp
+        5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-sync_wq
+        6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-kvfree_rcu_reclaim
+        7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_flushwq
+        8 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+       10 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+       13 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_percpu_wq
+
+[4] TOP 10 CPU-CONSUMING PROCESSES (Timestamp: 2026-12-05 23:40:32)
+------------------------------------------------------------------------------
+  PID      USER              %CPU    %MEM ELAPSED      COMMAND                STATUS
+  22882    shahsad+          2.5%    0.1% 00:00        bash                   NORMAL
+  9281     shahsad+          2.0%   19.7% 28:14        MainThread             NORMAL
+  8339     shahsad+          2.0%    9.4% 31:12        MainThread             NORMAL
+  8278     shahsad+          1.0%    5.2% 31:14        MainThread             NORMAL
+  8428     shahsad+          0.5%    8.1% 31:04        copilot-runtime        NORMAL
+  9238     shahsad+          0.4%    0.5% 28:15        code-fd90a6deb0        NORMAL
+  8332     shahsad+          0.4%    3.2% 31:12        MainThread             NORMAL
+  8568     shahsad+          0.4%    0.1% 29:36        bash                   NORMAL
+  8535     shahsad+          0.2%    0.3% 29:43        sshd-session           NORMAL
+  9219     shahsad+          0.2%    0.3% 28:15        sshd-session           NORMAL
+
+[5] TOP 10 MEMORY-CONSUMING PROCESSES (Timestamp: 2026-12-05 23:40:32)
+------------------------------------------------------------------------------
+  PID      USER              %MEM    %CPU     RSS_MB COMMAND                 
+  9281     shahsad+         19.7%    2.0%    363.8MB MainThread              
+  8339     shahsad+          9.4%    2.0%    173.8MB MainThread              
+  8428     shahsad+          8.1%    0.5%    150.4MB copilot-runtime         
+  8278     shahsad+          5.2%    1.0%     96.1MB MainThread              
+  1223     lightdm           4.6%    0.0%     86.2MB labwc                   
+  1294     lightdm           4.0%    0.0%     74.9MB pi-greeter              
+  8332     shahsad+          3.2%    0.4%     60.8MB MainThread              
+  9293     shahsad+          2.3%    0.0%     42.6MB MainThread              
+  17906    shahsad+          1.5%    0.1%     29.5MB python3                 
+  1222     lightdm           1.2%    0.0%     23.0MB wireplumber             
+
+==============================================================================
+ Saved Monitoring Report : /home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/reports/resource_monitor_20261205_234032.txt
+==============================================================================

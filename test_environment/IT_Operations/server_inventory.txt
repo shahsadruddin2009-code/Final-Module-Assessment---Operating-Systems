@@ -1,0 +1,2 @@
+pi-node-01.local | Raspberry Pi 5 (8GB) | Role: Monitoring & Backup Controller
+ubuntu-srv-01    | Ubuntu 24.04 LTS     | Role: Primary Application Server

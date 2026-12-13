@@ -1,0 +1,76 @@
+==============================================================================
+ UNIFIED NETWORK AUTHENTICATION, SSH & ORIGIN ACCESS CONTROL REPORT
+==============================================================================
+ Run Date & Time          : 2026-12-09 23:26:25
+ Host Platform            : Linux 6.18.50+rpt-rpi-v8 (aarch64) [Raspberry Pi Detected]
+ Executed By              : admin (admin)
+ CIDR Allowlist Enforced  : YES
+ Trusted Subnets          : 127.0.0.0/8, ::1/128, 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16
+ Blocked Attacker IPs     : None
+ Active HMAC Net Tokens   : 0
+ Per-IP Failed Auth Map   : Zero failed IP attempts
+------------------------------------------------------------------------------
+==============================================================================
+ OS NETWORK AUTHENTICATION, SSH HARDENING & INTRUSION AUDIT REPORT
+==============================================================================
+ Run Date & Time   : 2026-12-09 23:26:25
+ Hostname / Kernel : shahzad-sadruddin | Linux 6.18.50+rpt-rpi-v8 aarch64
+ SSH Config Path   : /etc/ssh/sshd_config
+==============================================================================
+
+[1] SSH DAEMON (sshd_config) NETWORK AUTHENTICATION POSTURE
+------------------------------------------------------------------------------
+  [PASS]     PermitEmptyPasswords = no
+  [PASS]     PermitRootLogin = prohibit-password
+  [PASS]     PubkeyAuthentication = yes
+  [MEDIUM]   PasswordAuthentication = yes -> Exposed to SSH credential stuffing on Raspberry Pi/Ubuntu.
+             Remediation: Provision SSH keys and set 'PasswordAuthentication no'
+  [LOW]      MaxAuthTries = 6 -> Recommend setting 'MaxAuthTries 3' or '4'
+
+[2] PAM LOCKOUT, HOST FIREWALL & INTRUSION PREVENTION STATUS
+------------------------------------------------------------------------------
+  [INFO]     PAM SSH Brute-Force Module : Standard PAM stack (no explicit pam_faillock rule in sshd)
+  [OPTIONAL]  Network Defense Tool      : ufw not installed (sudo apt install ufw)
+  [OPTIONAL]  Network Defense Tool      : fail2ban-client not installed (sudo apt install fail2ban)
+
+[3] ACTIVE AUTHENTICATED SESSIONS & ESTABLISHED NETWORK CONNECTIONS
+------------------------------------------------------------------------------
+  Logged-In OS Sessions (who):
+    shahsadruddin007 sshd pts/3   2026-12-09 22:56 (192.168.2.11)
+    lightdm  seat0        2026-12-07 13:31
+
+  Established TCP Sessions (ss -tn state established):
+    Recv-Q Send-Q Local Address:Port     Peer Address:Port 
+    0      0       192.168.2.20:59680   4.249.131.160:443  
+    0      0          127.0.0.1:53613       127.0.0.1:47716
+    0      0          127.0.0.1:55308       127.0.0.1:45881
+    0      0          127.0.0.1:45881       127.0.0.1:55308
+    0      0          127.0.0.1:47716       127.0.0.1:53613
+    0      0       192.168.2.20:58188   20.85.130.105:443  
+    0      232     192.168.2.20:22       192.168.2.11:64242
+    0      0       192.168.2.20:45444  74.151.238.102:443  
+    0      0       192.168.2.20:37318 176.126.241.153:443  
+    0      0       192.168.2.20:59870   140.82.114.22:443  
+    0      0       192.168.2.20:41142     13.107.5.93:443  
+
+[4] FAILED NETWORK AUTHENTICATION & BRUTE-FORCE TELEMETRY
+------------------------------------------------------------------------------
+  Auth Log Source               : /var/log/auth.log
+  Failed Network Auth Events    : 6
+  Recent Failed Network Login Samples:
+    2026-12-07T00:42:04.814818-05:00 shahzad-sadruddin sshd-session[59206]: Failed password for shahsadruddin007 from 192.168.2.20 port 59310 ssh2
+    2026-12-08T03:23:26.584979+10:00 shahzad-sadruddin sshd-session[6803]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=fe80::4d:12fb:abe8:ca05%wlan0  user=shahsadruddin007
+    2026-12-08T03:23:28.838287+10:00 shahzad-sadruddin sshd-session[6803]: Failed password for shahsadruddin007 from fe80::4d:12fb:abe8:ca05%wlan0 port 62244 ssh2
+    2026-12-08T03:48:10.352412+10:00 shahzad-sadruddin sshd-session[16760]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.2.11  user=shahsadruddin007
+    2026-12-08T03:48:12.019614+10:00 shahzad-sadruddin sshd-session[16760]: Failed password for shahsadruddin007 from 192.168.2.11 port 54825 ssh2
+
+==============================================================================
+ NETWORK AUTHENTICATION AUDIT SUMMARY (2026-12-09 23:26:25)
+==============================================================================
+  SSH / Network Config Weaknesses            : 2
+  Failed OS Network Login Attempts           : 6
+  Saved Report Path                          : /home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/reports/network_auth_os_20261209_232625.txt
+==============================================================================
+------------------------------------------------------------------------------
+ Saved JSON Report        : /home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/reports/network_auth_report_20261209_232625.json
+==============================================================================

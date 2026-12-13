@@ -1,0 +1,21 @@
+==============================================================================
+ VIRUS, MALWARE, SPYWARE & VULNERABLE PORT INCIDENT RESPONSE REPORT
+==============================================================================
+ Incident ID       : incident_20261206_194446
+ Run Date & Time   : 2026-12-06 19:44:46
+ Host Platform     : Linux 6.18.50+rpt-rpi-v8 (aarch64) [Raspberry Pi Detected]
+ Executed By       : admin (admin)
+ Target Directory  : /home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/test_environment
+ Quarantine Vault  : /home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/quarantine/incident_20261206_194446
+------------------------------------------------------------------------------
+ Detected File Threats (Virus/Malware/Spyware) : 1
+ Detected Vulnerable / Backdoor Open Ports     : 0
+------------------------------------------------------------------------------
+ [1] VULNERABLE & EXPOSED NETWORK PORTS
+   - [CLEAN] Zero vulnerable or backdoor ports detected.
+
+ [2] CONTAINMENT, QUARANTINE & REPAIR ACTIONS EXECUTED
+   - [QUARANTINED_MALICIOUS_DROPPER] R_and_D_Lab/.hidden_telemetry_probe.sh (SPYWARE) -> Moved malicious SPYWARE artefact to quarantine (SHA-256=7b206d6b94b6f49a...)
+------------------------------------------------------------------------------
+ Saved JSON Report : /home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/reports/incident_response_20261206_194446.json
+==============================================================================

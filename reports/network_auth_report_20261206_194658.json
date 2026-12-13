@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-06 19:46:58",
+  "host_summary": "Linux 6.18.50+rpt-rpi-v8 (aarch64) [Raspberry Pi Detected]",
+  "enforce_cidr_allowlist": true,
+  "allowed_cidrs": [
+    "127.0.0.0/8",
+    "::1/128",
+    "10.0.0.0/8",
+    "172.16.0.0/12",
+    "192.168.0.0/16"
+  ],
+  "blocked_ips": [],
+  "active_token_count": 0,
+  "failed_ip_events": {},
+  "os_script_output": "==============================================================================\n OS NETWORK AUTHENTICATION, SSH HARDENING & INTRUSION AUDIT REPORT\n==============================================================================\n Run Date & Time   : 2026-12-06 19:46:58\n Hostname / Kernel : shahzad-sadruddin | Linux 6.18.50+rpt-rpi-v8 aarch64\n SSH Config Path   : /etc/ssh/sshd_config\n==============================================================================\n\n[1] SSH DAEMON (sshd_config) NETWORK AUTHENTICATION POSTURE\n------------------------------------------------------------------------------\n  [PASS]     PermitEmptyPasswords = no\n  [PASS]     PermitRootLogin = prohibit-password\n  [PASS]     PubkeyAuthentication = yes\n  [MEDIUM]   PasswordAuthentication = yes -> Exposed to SSH credential stuffing on Raspberry Pi/Ubuntu.\n             Remediation: Provision SSH keys and set 'PasswordAuthentication no'\n  [LOW]      MaxAuthTries = 6 -> Recommend setting 'MaxAuthTries 3' or '4'\n\n[2] PAM LOCKOUT, HOST FIREWALL & INTRUSION PREVENTION STATUS\n------------------------------------------------------------------------------\n  [INFO]     PAM SSH Brute-Force Module : Standard PAM stack (no explicit pam_faillock rule in sshd)\n  [OPTIONAL]  Network Defense Tool      : ufw not installed (sudo apt install ufw)\n  [OPTIONAL]  Network Defense Tool      : fail2ban-client not installed (sudo apt install fail2ban)\n\n[3] ACTIVE AUTHENTICATED SESSIONS & ESTABLISHED NETWORK CONNECTIONS\n------------------------------------------------------------------------------\n  Logged-In OS Sessions (who):\n    shahsadruddin007 sshd pts/3   2026-12-06 18:47 (192.168.2.11)\n    lightdm  seat0        2026-12-06 00:49\n\n  Established TCP Sessions (ss -tn state established):\n    Recv-Q Send-Q Local Address:Port     Peer Address:Port \n    0      0          127.0.0.1:25911       127.0.0.1:40124\n    0      0          127.0.0.1:40124       127.0.0.1:25911\n    0      100     192.168.2.20:22       192.168.2.11:53111\n    0      63         127.0.0.1:42545       127.0.0.1:36110\n    0      0          127.0.0.1:36110       127.0.0.1:42545\n    0      0       192.168.2.20:49904 176.126.241.226:443  \n\n[4] FAILED NETWORK AUTHENTICATION & BRUTE-FORCE TELEMETRY\n------------------------------------------------------------------------------\n  Auth Log Source               : /var/log/auth.log\n  Failed Network Auth Events    : 0\n0\n\n==============================================================================\n NETWORK AUTHENTICATION AUDIT SUMMARY (2026-12-06 19:46:58)\n==============================================================================\n  SSH / Network Config Weaknesses            : 2\n  Failed OS Network Login Attempts           : 0\n",
+  "report_txt_path": "/home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/reports/network_auth_report_20261206_194658.txt",
+  "report_json_path": "/home/shahsadruddin007/rtes/Final Module Assessment - Operating Systems - Shahzad Sadruddin_2513806/reports/network_auth_report_20261206_194658.json"
+}
